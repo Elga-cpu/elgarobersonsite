@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-subtle: var(--subtle);
+  --color-border: var(--border);
+  --color-border-faint: var(--border-faint);
+  --color-surface: var(--surface);
+  --font-sans: var(--font-inter), sans-serif;
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  color-scheme: dark;
+  --background: #0d0d0d;
+  --foreground: #f2efe8;
+  --primary: #c8922a;
+  --primary-foreground: #0d0d0d;
+  --muted: #141414;
+  --muted-foreground: #888888;
+  --subtle: #a8a49a;
+  --border: #2a2a2a;
+  --border-faint: #1e1e1e;
+  --surface: #0d0d0d;
+  --radius: 0rem;
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground; }
+}
+
+@layer components {
+  .prose-custom h2 {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .prose-custom section:first-child h2 {
+    margin-top: 0;
+  }
+}
