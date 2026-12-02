@@ -9,6 +9,7 @@ export function SiteNav() {
       <div className="flex gap-4 sm:gap-8">
         {[
           { href: '#work', label: 'Work' },
+          { href: '/strategy', label: 'Strategy' },
           { href: SUBSTACK_URL, label: 'Writing', external: true },
           { href: '#about', label: 'About' },
           { href: '#contact', label: 'Contact' },
