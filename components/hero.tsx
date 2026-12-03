@@ -24,10 +24,17 @@ export function Hero() {
       </p>
       <div className="flex flex-col gap-4 sm:flex-row">
         <a
+          href="/Elga_Roberson_Resume.pdf"
+          download
+          className="inline-block bg-primary px-7 py-3 text-center font-display text-sm font-bold tracking-wide text-primary-foreground transition-colors hover:brightness-110"
+        >
+          Download Resume
+        </a>
+        <a
           href={SUBSTACK_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block bg-primary px-7 py-3 text-center font-display text-sm font-bold tracking-wide text-primary-foreground transition-colors hover:brightness-110"
+          className="inline-block border border-border px-7 py-3 text-center font-display text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
         >
           Read Manufactured Longing
         </a>

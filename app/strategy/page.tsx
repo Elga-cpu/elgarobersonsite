@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { SiteNav } from '@/components/site-nav'
 
 export const metadata: Metadata = {
-  title: 'Applied Strategy and Innovation â Elga Roberson',
+  title: 'Applied Strategy and Innovation | Elga Roberson',
   description: 'Independent tools and systems built to solve real operational, narrative, and AI enablement challenges.',
 }
 
@@ -116,7 +116,7 @@ function ProjectCard({ project, compact }: { project: typeof primary[0]; compact
         className="mt-auto text-[13px] font-semibold transition-colors group-hover:underline"
         style={{ color: project.accent }}
       >
-        Explore project â
+        Explore project &rarr;
       </span>
     </a>
   )

@@ -1,6 +1,6 @@
 import { SiteNav } from '@/components/site-nav'
 import { Hero } from '@/components/hero'
-import { Metrics, Work, Publications, Skills } from '@/components/sections'
+import { Metrics, Work, Publications, About, Skills } from '@/components/sections'
 import { Contact } from '@/components/contact'
 
 export default function Page() {
@@ -15,6 +15,7 @@ export default function Page() {
         </div>
         <Work />
         <Publications />
+        <About />
         <Skills />
         <Contact />
       </main>

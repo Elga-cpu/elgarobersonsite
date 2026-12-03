@@ -7,7 +7,7 @@ export const metrics = [
   { num: '300', label: 'Writers managed and developed' },
   { num: '52', label: 'Original stories shipped per year' },
   { num: '10M', label: 'Monthly views at peak' },
-  { num: 'One', label: 'Point of view.' },
+  { num: '95%', label: 'Production time reduced' },
 ]
 
 export const work = [
@@ -25,7 +25,7 @@ export const work = [
   },
   {
     tag: 'Copywriting',
-    title: 'Copy Samples â Smeg',
+    title: 'Copy Samples — Smeg',
     desc: 'Brand voice demonstration across tagline, social, and long form essay formats.',
     href: '/work/smeg-copy-samples',
   },
@@ -37,7 +37,7 @@ export const work = [
   },
   {
     tag: 'Original IP',
-    title: 'Decisions â Story Bible',
+    title: 'Decisions — Story Bible',
     desc: 'Two people who love each other discover that love is not always enough to make the same choice. An original dramatic series built from a single scene that earns everything it asks the audience to feel.',
     href: '/work/decisions-story-bible',
   },
@@ -85,7 +85,7 @@ export const publications = [
     href: 'https://www.askmen.com/entertainment/tv_film/spike-lee-s-da-5-bloods-and-what-the-vietnam-war-did-to-my-father.html',
   },
   {
-    title: 'Film Review â Featured External Review',
+    title: 'Film Review — Featured External Review',
     outlet: 'IMDB',
     href: 'https://www.imdb.com/title/tt9352356/externalreviews',
   },
