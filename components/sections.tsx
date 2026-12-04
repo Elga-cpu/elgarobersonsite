@@ -99,13 +99,13 @@ export function About() {
       <SectionLabel>About</SectionLabel>
       <div className="mb-12 max-w-xl">
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
-          I build operational infrastructure and write the standards that hold it together. My work sits at the intersection of systems thinking, editorial precision, and workforce management — building the processes, frameworks, and governance structures that let large teams produce consistent, high quality output on deadline.
+          I build operational infrastructure and write the standards that hold it together. My work sits at the intersection of systems thinking, editorial precision, and workforce management; building the processes, frameworks, and governance structures that let large teams produce consistent, high quality output on deadline.
         </p>
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
-          Over six years I managed 300 contributors, owned a seven figure budget, and shipped weekly against a live production calendar with zero missed milestones. I designed intake and prioritization systems, vendor management playbooks, onboarding and training programs, quality assurance frameworks, and review and approval workflows from scratch.
+          Over six years I managed 300 contributors, owned a seven figure budget, and shipped weekly against a live production calendar with zero missed milestones. I designed intake and prioritization systems, vendor management playbooks, onboarding and training programs, quality assurance frameworks, and review and approval workflows from scratch. Before that I operated my own site which I built from the ground up running all socials and content. At its peak it garnered 5m monthly site visitors before I closed and transitioned further into my career.
         </p>
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
-          I also write. Published bylines in AskMen, film criticism featured on IMDB, original IP through Fanboy Comics, executive ghostwriting, brand copywriting, and cultural commentary through Manufactured Longing. Writing is how I think — whether the output is a style guide for 300 people, a governance framework for a new tool, or an essay for a general audience.
+          I also write. Published bylines in AskMen, film criticism featured on IMDB, original IP through Fanboy Comics, executive ghostwriting, brand copywriting, and cultural commentary through Manufactured Longing. Writing is how I think. Whether the output is a style guide for 300 people, a governance framework for a new tool, or an essay for a general audience.
         </p>
         <p className="text-[0.9375rem] leading-relaxed text-subtle">
           What I do is transferable by design: building systems that scale, training people to use them, and holding the standard once they do. The industry is incidental. The discipline is the point.
