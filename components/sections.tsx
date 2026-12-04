@@ -99,10 +99,16 @@ export function About() {
       <SectionLabel>About</SectionLabel>
       <div className="mb-12 max-w-xl">
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
-          I build the systems that let creative teams ship at scale. For six years I ran content operations for a platform with over 100 million downloads, managing 300 contributors, a seven figure budget, and 52 productions a year on a weekly cadence with zero missed milestones.
+          I build operational infrastructure and write the standards that hold it together. My work sits at the intersection of systems thinking, editorial precision, and workforce management — building the processes, frameworks, and governance structures that let large teams produce consistent, high quality output on deadline.
+        </p>
+        <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
+          Over six years I managed 300 contributors, owned a seven figure budget, and shipped weekly against a live production calendar with zero missed milestones. I designed intake and prioritization systems, vendor management playbooks, onboarding and training programs, quality assurance frameworks, and review and approval workflows from scratch.
+        </p>
+        <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
+          I also write. Published bylines in AskMen, film criticism featured on IMDB, original IP through Fanboy Comics, executive ghostwriting, brand copywriting, and cultural commentary through Manufactured Longing. Writing is how I think — whether the output is a style guide for 300 people, a governance framework for a new tool, or an essay for a general audience.
         </p>
         <p className="text-[0.9375rem] leading-relaxed text-subtle">
-          I write, too. Published bylines in AskMen and film criticism featured on IMDB. Everything I build starts from the same place: clear thinking, tight process, and work that earns the audience it asks for.
+          What I do is transferable by design: building systems that scale, training people to use them, and holding the standard once they do. The industry is incidental. The discipline is the point.
         </p>
       </div>
     </>
