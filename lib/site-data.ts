@@ -50,25 +50,25 @@ export const work = [
   {
     tag: 'AI Workflow Systems',
     title: 'RELAY',
-    desc: 'AI Workflow Orchestration, Governance and Enterprise Enablement.',
+    desc: 'A framework for integrating AI tools into live production environments without losing quality control. Maps evaluation criteria, approval gates, training rollout, and efficiency measurement into one system. Built from deploying 5 AI tools across a 300 person workforce with governance standards that scaled adoption while maintaining editorial integrity.',
     href: 'https://elga-cpu.github.io/relay/',
   },
   {
     tag: 'Narrative Intelligence',
     title: 'SIGNAL',
-    desc: 'Narrative Intelligence and Editorial Governance Platform.',
+    desc: 'A system for maintaining voice, tone, and structural consistency across hundreds of contributors producing at weekly cadence. Solves the problem every scaled content operation hits: how do you keep 300 writers sounding like one brand without reviewing every word yourself. Built from the editorial bible and style guide architecture that governed 52 releases per year.',
     href: 'https://elga-cpu.github.io/signal/',
   },
   {
     tag: 'Operations Intelligence',
     title: 'FORGE',
-    desc: 'Enterprise Operations Intelligence and Strategic Execution.',
+    desc: 'A framework for building operational infrastructure from zero — intake and prioritization, scheduling, vendor management, capacity planning, and performance tracking — in environments where none of it exists yet. Designed from standing up the entire production system behind a live service platform: no inherited processes, no existing playbooks, everything built and pressure tested in production.',
     href: 'https://elga-cpu.github.io/forge/',
   },
   {
     tag: 'Strategic Execution',
     title: 'VECTOR',
-    desc: 'Organizational Objectives Aligned to Accountable Initiatives.',
+    desc: 'A system for translating high level business goals into trackable production commitments with clear ownership, milestone visibility, and predictive forecasting. Built from producing quarterly goal tracking and bi weekly status reports that gave leadership real time visibility into pipeline health, resource allocation, and production risks across a seven figure operation.',
     href: 'https://elga-cpu.github.io/vector/',
   },
 ]
