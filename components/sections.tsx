@@ -99,7 +99,7 @@ export function Bluntbit() {
       <section aria-labelledby="bluntbit-title" className="max-w-xl">
         <h2 id="bluntbit-title" className="mb-5 font-display text-3xl font-bold tracking-tight text-foreground">Bluntbit</h2>
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
-          Started as a study to see if I could curate the latest interesting videos and media daily. It turned into a highly curated viral media site that led with headlines designed to convert, and they did, into hundreds of thousands of views. At its peak bluntbit had millions of monthly users.
+          Started as a study to see if I could curate the latest interesting videos and media daily. It turned into a highly curated viral media site that led with headlines designed to convert, and they did, into hundreds of thousands of views. At its peak, Bluntbit reached 7 million monthly visitors.
         </p>
         <p className="text-[0.9375rem] leading-relaxed text-subtle">
           The project ran its course and I moved on in my career, but I take those lessons in growth, consistency, operations, curation, and audience behavior with me everywhere I go. I did it with minimal ad spend. Just a hook that captured an audience who knew exactly what they got when they visited bluntbit.
