@@ -12,6 +12,12 @@ export const metrics = [
 
 export const work = [
   {
+    tag: 'Creative Strategy · Direct Response',
+    title: 'Garnmet — Your Emergency Closet',
+    desc: 'An independent campaign for a fictional $68 garment bag, with two ad angles, a video sales letter, and a clickable landing page.',
+    href: '/work/garnmet',
+  },
+  {
     tag: 'AI Systems',
     title: 'Editorial Decision Framework',
     desc: 'AI assisted OKR pipeline governing a 300 person writing organization from brief to performance lock.',
