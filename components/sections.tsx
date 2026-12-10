@@ -48,7 +48,7 @@ export function Work() {
               key={item.title}
               href={item.href}
               {...extraProps}
-              className="group block bg-background p-8 no-underline outline-none transition-colors hover:bg-muted focus-visible:bg-muted"
+              className="group block bg-background p-8 no-underline outline-none transition-colors hover:bg-muted focus-visible:bg-muted sm:last:odd:col-span-2"
             >
               <div className="mb-3 text-[0.7rem] font-medium uppercase tracking-[0.1em] text-primary">
                 {item.tag}
