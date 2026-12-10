@@ -14,7 +14,7 @@ export const work = [
   {
     tag: 'Creative Strategy · Direct Response',
     title: 'Garnmet — Your Emergency Closet',
-    desc: 'An independent campaign for a fictional $68 garment bag, with two ad angles, a video sales letter, and a clickable landing page.',
+    desc: 'A direct-response spec campaign for a $68 garment bag, with two ad angles, a video sales letter, and a clickable landing page.',
     href: '/work/garnmet',
   },
   {
@@ -44,7 +44,7 @@ export const work = [
   {
     tag: 'Original IP',
     title: 'Decisions — Story Bible',
-    desc: 'Two people who love each other discover that love is not always enough to make the same choice. An original dramatic series built from a single scene that earns everything it asks the audience to feel.',
+    desc: 'Two people who love each other discover that love is not always enough to make the same choice. Read the original opening scene and the series story bible.',
     href: '/work/decisions-story-bible',
   },
   {
@@ -55,26 +55,26 @@ export const work = [
   },
   {
     tag: 'AI Workflow Systems',
-    title: 'RELAY',
-    desc: 'A framework for integrating AI tools into live production environments without losing quality control. Maps evaluation criteria, approval gates, training rollout, and efficiency measurement into one system. Built from deploying 5 AI tools across a 300 person workforce with governance standards that scaled adoption while maintaining editorial integrity.',
+    title: 'RELAY: AI adoption playbook',
+    desc: 'Evaluate AI tools, set approval gates, and train teams to use them in live production.',
     href: 'https://elga-cpu.github.io/relay/',
   },
   {
     tag: 'Narrative Intelligence',
-    title: 'SIGNAL',
-    desc: 'A system for maintaining voice, tone, and structural consistency across hundreds of contributors producing at weekly cadence. Solves the problem every scaled content operation hits: how do you keep 300 writers sounding like one brand without reviewing every word yourself. Built from the editorial bible and style guide architecture that governed 52 releases per year.',
+    title: 'SIGNAL: Editorial voice system',
+    desc: 'Keep voice, tone, and story structure consistent across a large writing team.',
     href: 'https://elga-cpu.github.io/signal/',
   },
   {
     tag: 'Operations Intelligence',
-    title: 'FORGE',
-    desc: 'A framework for building operational infrastructure from zero — intake and prioritization, scheduling, vendor management, capacity planning, and performance tracking — in environments where none of it exists yet. Designed from standing up the entire production system behind a live service platform: no inherited processes, no existing playbooks, everything built and pressure tested in production.',
+    title: 'FORGE: Production operations blueprint',
+    desc: 'Set up intake, staffing, vendor workflows, and production tracking from scratch.',
     href: 'https://elga-cpu.github.io/forge/',
   },
   {
     tag: 'Strategic Execution',
-    title: 'VECTOR',
-    desc: 'A system for translating high level business goals into trackable production commitments with clear ownership, milestone visibility, and predictive forecasting. Built from producing quarterly goal tracking and bi weekly status reports that gave leadership real time visibility into pipeline health, resource allocation, and production risks across a seven figure operation.',
+    title: 'VECTOR: Planning and reporting system',
+    desc: 'Turn quarterly goals into assigned milestones, and report risks and staffing needs before deadlines slip.',
     href: 'https://elga-cpu.github.io/vector/',
   },
 ]
@@ -98,8 +98,8 @@ export const publications = [
 ]
 
 export const skills = [
-  'Senior Producer', 'Live Service', 'Narrative Design', 'AI Content Strategy',
+  'Brand Copywriting', 'Content Strategy', 'Senior Producer', 'Live Service', 'Narrative Design', 'AI Content Strategy',
   'Claude', 'ChatGPT', 'Gemini', 'DeepSeek', 'Prompt Engineering', 'Brand Voice',
   'Executive Ghostwriting', 'Jira', 'Agile Production', 'Content Operations',
-  'Editorial Direction', 'Pipeline Architecture', 'Team Leadership', 'Copy Lead',
+  'Editorial Direction', 'Pipeline Architecture', 'Team Leadership',
 ]

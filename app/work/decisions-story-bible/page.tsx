@@ -14,6 +14,20 @@ export default function DecisionsStoryBible() {
       </p>
 
       <section className="mb-12">
+        <h2 className="mb-3 font-display text-xl font-bold text-foreground">Opening scene</h2>
+        <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
+          Performance note. Keep the delivery conversational. Let the pause after “Not really” carry the turn.
+        </p>
+        <a href="/work/decisions-script.pdf" className="text-primary underline underline-offset-4">
+          Read the screenplay (PDF)
+        </a>
+        <figure className="mt-5">
+          <img src="/work/decisions-script.jpg" width={686} height={623} alt="Excerpt from Decisions, showing Samantha telling Chris she is pregnant." className="h-auto w-full max-w-md border" />
+          <figcaption className="mt-2 text-sm text-muted-foreground">A page from the original screenplay.</figcaption>
+        </figure>
+      </section>
+
+      <section className="mb-12">
         <h2 className="mb-4 font-display text-xl font-bold text-foreground">The Premise</h2>
         <p className="text-[0.9375rem] leading-relaxed text-subtle">
           Two people who love each other discover that love is not always enough to make the same
