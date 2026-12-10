@@ -92,6 +92,23 @@ export function Publications() {
   )
 }
 
+export function Bluntbit() {
+  return (
+    <>
+      <Rule id="bluntbit" />
+      <section aria-labelledby="bluntbit-title" className="max-w-xl">
+        <h2 id="bluntbit-title" className="mb-5 font-display text-3xl font-bold tracking-tight text-foreground">Bluntbit</h2>
+        <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
+          Started as a study to see if I could curate the latest interesting videos and media daily. It turned into a highly curated viral media site that led with headlines designed to convert, and they did, into hundreds of thousands of views. At its peak bluntbit had millions of monthly users.
+        </p>
+        <p className="text-[0.9375rem] leading-relaxed text-subtle">
+          The project ran its course and I moved on in my career, but I take those lessons in growth, consistency, operations, curation, and audience behavior with me everywhere I go. I did it with minimal ad spend. Just a hook that captured an audience who knew exactly what they got when they visited bluntbit.
+        </p>
+      </section>
+    </>
+  )
+}
+
 export function About() {
   return (
     <>
@@ -102,7 +119,7 @@ export function About() {
           I build operational infrastructure and write the standards that hold it together. My work sits at the intersection of systems thinking, editorial precision, and workforce management; building the processes, frameworks, and governance structures that let large teams produce consistent, high quality output on deadline.
         </p>
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
-          Over six years I managed 300 contributors, owned a seven figure budget, and shipped weekly against a live production calendar with zero missed milestones. I designed intake and prioritization systems, vendor management playbooks, onboarding and training programs, quality assurance frameworks, and review and approval workflows from scratch. Before that I operated my own site which I built from the ground up running all socials and content. At its peak it garnered 7 million monthly site visitors before I closed and transitioned further into my career.
+          Over six years I managed 300 contributors, owned a seven figure budget, and shipped weekly against a live production calendar with zero missed milestones. I designed intake and prioritization systems, vendor management playbooks, onboarding and training programs, quality assurance frameworks, and review and approval workflows from scratch.
         </p>
         <p className="mb-4 text-[0.9375rem] leading-relaxed text-subtle">
           I also write. Published bylines in AskMen, film criticism featured on IMDB, original IP through Fanboy Comics, executive ghostwriting, brand copywriting, and cultural commentary through Manufactured Longing. Writing is how I think. Whether the output is a style guide for 300 people, a governance framework for a new tool, or an essay for a general audience.

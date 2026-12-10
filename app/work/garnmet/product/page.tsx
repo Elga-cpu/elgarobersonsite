@@ -48,7 +48,7 @@ export default function GarnmetProductPage() {
           <p className="mt-4 max-w-2xl text-lg leading-relaxed">Your suitcase can carry everything you packed. When you have to change at the venue, Garnmet keeps the outfit you came for right where you need it.</p>
           <details className="mt-6">
             <summary className="inline-block cursor-pointer bg-[#2e422f] px-5 py-3 font-semibold text-white underline-offset-4 hover:underline">Shop the $68 garment bag</summary>
-            <p className="mt-3 text-sm">Garnmet is a fictional product. This is a portfolio demonstration.</p>
+            <p className="mt-3 text-sm">This product page is a portfolio demonstration.</p>
           </details>
         </section>
         <footer className="border-t border-[#ccc8bb] py-6 text-sm">Independent landing-page concept by Elga Roberson.</footer>

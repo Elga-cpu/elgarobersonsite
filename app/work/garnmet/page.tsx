@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Garnmet Campaign Spec | Elga Roberson',
-  description: 'An independent direct-response campaign for a fictional $68 garment bag.',
+  description: 'An independent direct-response campaign for a $68 garment bag.',
 }
 
 const script = [
@@ -33,7 +33,7 @@ export default function GarnmetCaseStudy() {
       <div className="space-y-10 pt-8 leading-relaxed text-subtle [&_h2]:mb-3 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-foreground [&_strong]:text-foreground">
         <section>
           <h2>Campaign brief</h2>
-          <p><strong>Objective.</strong> Drive purchases of a fictional $68 garment bag.</p>
+          <p><strong>Objective.</strong> Drive purchases of a $68 garment bag.</p>
           <p className="mt-2"><strong>Buyer.</strong> A wedding guest flying with one important outfit. Their existing suitcase is the default. The question is whether a dedicated bag is worth $68 for one trip.</p>
           <p className="mt-2"><strong>Insight.</strong> When the hotel stop disappears, the guest needs to get dressed with whatever they can grab from the car. The packing choice matters when the plan changes.</p>
           <p className="mt-2"><strong>Product demonstration.</strong> Lay the outfit flat, separate the shoes, and fold the bag into carry-on size.</p>
@@ -80,7 +80,7 @@ export default function GarnmetCaseStudy() {
           <p className="mt-3">Judge the test on <strong>cost per purchase</strong>. Use delivery cost, cost per click, and post-click purchase rate to diagnose the result. If Recognition has a durable cost advantage, increase its budget gradually. If Urgency draws clicks that rarely convert, test revealing Garnmet earlier.</p>
         </section>
       </div>
-      <footer className="mt-10 border-t pt-5 text-sm text-subtle">Fictional product and simulated buyer inputs. Campaign and testing are proposed.</footer>
+      <footer className="mt-10 border-t pt-5 text-sm text-subtle">Independent campaign spec. Buyer inputs are simulated. Testing is proposed.</footer>
     </main>
   )
 }

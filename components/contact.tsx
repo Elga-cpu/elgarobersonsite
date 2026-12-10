@@ -6,13 +6,10 @@ export function Contact() {
       <div id="contact" className="my-16 h-px bg-border" />
       <section className="py-12 text-center">
         <h2 className="mb-4 font-display text-3xl font-bold tracking-tight text-foreground">
-          Let&apos;s work together.
+          What I&apos;m Looking For
         </h2>
-        <p className="mb-2 text-[0.9375rem] text-muted-foreground">
-          Open to roles in production, content, narrative, and AI strategy.
-        </p>
-        <p className="mb-8 text-xs font-medium uppercase tracking-[0.1em] text-primary">
-          Senior Producer &middot; Content Operations &middot; AI Workflow Strategist
+        <p className="mx-auto mb-8 max-w-xl text-[0.9375rem] leading-relaxed text-subtle">
+          I want to own the voice and the system behind it at a company that ships fast and respects the craft. If that&apos;s you, let&apos;s talk.
         </p>
         <div className="mb-8">
           <a
